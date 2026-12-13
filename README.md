@@ -1,4 +1,5 @@
 # ☕ 카페 키오스크 (Cafe Kiosk)
+> **EN** — A console cafe-ordering kiosk written in C, built as a first-year university assignment. Build with `gcc cafe_kiosk.c -o cafe_kiosk`.
 
 > C 언어로 만든 간단한 콘솔 기반 카페 주문 시스템
 
